@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/accountant-/static/css/main.db4b0dc7.css",
+    "main.js": "/accountant-/static/js/main.5c372ce5.js",
+    "index.html": "/accountant-/index.html",
+    "main.db4b0dc7.css.map": "/accountant-/static/css/main.db4b0dc7.css.map",
+    "main.5c372ce5.js.map": "/accountant-/static/js/main.5c372ce5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.db4b0dc7.css",
+    "static/js/main.5c372ce5.js"
+  ]
+}
