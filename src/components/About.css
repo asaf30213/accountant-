@@ -1,0 +1,131 @@
+.about {
+  padding: 110px 24px;
+  background: var(--off-white);
+  position: relative;
+}
+
+.about-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 72px;
+  align-items: start;
+}
+
+.about-tag {
+  color: var(--gold);
+  font-weight: 700;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+  display: block;
+}
+
+.divider-left {
+  width: 52px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--gold), var(--gold-light));
+  border-radius: 2px;
+  margin: 16px 0 24px;
+}
+
+.about-desc {
+  color: var(--text);
+  font-size: 1.02rem;
+  line-height: 1.85;
+  margin-bottom: 16px;
+}
+
+.about-numbers {
+  display: flex;
+  gap: 32px;
+  margin-top: 36px;
+  padding-top: 32px;
+  border-top: 1px solid var(--light-gray);
+}
+
+.about-num span {
+  display: block;
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--navy);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+
+.about-num p {
+  font-size: 0.85rem;
+  color: var(--gray);
+}
+
+/* Advantages grid */
+.about-advantages {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.advantage-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+  border: 1px solid transparent;
+}
+
+.advantage-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+  border-color: rgba(201, 168, 76, 0.3);
+}
+
+.advantage-icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, rgba(201, 168, 76, 0.1), rgba(232, 201, 122, 0.15));
+  border-radius: 12px;
+}
+
+.advantage-card h4 {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 4px;
+}
+
+.advantage-card p {
+  font-size: 0.82rem;
+  color: var(--gray);
+  line-height: 1.45;
+}
+
+@media (max-width: 960px) {
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-advantages {
+    grid-template-columns: 1fr;
+  }
+
+  .about-numbers {
+    gap: 20px;
+  }
+}
